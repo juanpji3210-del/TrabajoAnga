@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    background-color: rgb(115, 212, 237);
+}
+
+h1 {
+    color: rgb(255, 0, 0);
+}
+
+p {
+    font-size: 20px;
+}
+
+header {
+    background: #3b1bdc;
+    color: #fff;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+header span:first-child {
+    background: #ffc400;
+    color: #222;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+}
+
+header span:last-child {
+    font-size: 1rem;
+}
+
+main {
+    padding: 18px;
+}
